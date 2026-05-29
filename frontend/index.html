@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Hospital Management System</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header>
+  <h1>Hospital Management System</h1>
+  <nav>
+    <button data-tab="home" class="active">Home</button>
+    <button data-tab="about">About Us</button>
+    <button data-tab="contact">Contact Us</button>
+    <button data-tab="services">Hospital Services</button>
+    <button data-tab="official">Official</button>
+    <button data-tab="available-doctors">DRs Available</button>
+    <button data-tab="admission">Admission</button>
+    <button data-tab="patients">Patients</button>
+    <button data-tab="doctors">Doctors</button>
+    <button data-tab="appointments">Appointments</button>
+    <button data-tab="diagnostics">Diagnostics</button>
+    <button data-tab="billing">Billing</button>
+  </nav>
+</header>
+
+<main>
+  <section id="home" class="tab active home">
+    <div class="hero">
+      <div>
+        <p class="eyebrow">Patient care, records, and hospital information</p>
+        <h2>Welcome to the Hospital Management Portal</h2>
+        <p>Access hospital services, official updates, available departments, and admission details from one place.</p>
+      </div>
+      <div class="quick-panel">
+        <h3>Quick Sections</h3>
+        <div class="quick-links">
+          <button data-tab="services">Services</button>
+          <button data-tab="official">Official Updates</button>
+          <button data-tab="available-doctors">DRs Available</button>
+          <button data-tab="admission">Admission</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="overview-grid">
+      <article>
+        <h3>Hospital Services</h3>
+        <ul>
+          <li>Indoor</li>
+          <li>Outdoor</li>
+          <li>Diagnostic Center</li>
+        </ul>
+      </article>
+      <article>
+        <h3>Official</h3>
+        <ul>
+          <li>Notice</li>
+          <li>Tender</li>
+          <li>Order</li>
+          <li>Circular</li>
+        </ul>
+      </article>
+      <article>
+        <h3>DRs Available</h3>
+        <ul>
+          <li>General Medicine</li>
+          <li>General Surgery</li>
+          <li>Neuro Medicine</li>
+          <li>Nephrology</li>
+          <li>Gastroenterology</li>
+          <li>Cardiology</li>
+          <li>ENT</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section id="about" class="tab">
+    <h2>About Us</h2>
+    <p class="lead">Our hospital provides coordinated patient care through indoor, outdoor, emergency, diagnostic, and specialist consultation services.</p>
+    <div class="info-band">
+      <p>We focus on accessible treatment, timely records, clear communication, and reliable service management for patients and hospital staff.</p>
+    </div>
+  </section>
+
+  <section id="contact" class="tab">
+    <h2>Contact Us</h2>
+    <div class="contact-grid">
+      <div>
+        <h3>Hospital Help Desk</h3>
+        <p>Phone: +91 00000 00000</p>
+        <p>Email: helpdesk@hospital.example</p>
+      </div>
+      <div>
+        <h3>Address</h3>
+        <p>Main Hospital Campus</p>
+        <p>City, District, State</p>
+      </div>
+      <div>
+        <h3>Hours</h3>
+        <p>Outdoor: 9:00 AM - 4:00 PM</p>
+        <p>Emergency: 24 hours</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="tab">
+    <h2>Hospital Services</h2>
+    <div class="service-list">
+      <article>
+        <h3>Indoor</h3>
+        <p>Admission, ward care, nursing support, monitoring, and discharge coordination.</p>
+      </article>
+      <article>
+        <h3>Outdoor</h3>
+        <p>OPD registration, doctor consultation, prescriptions, follow-up visits, and referrals.</p>
+      </article>
+      <article>
+        <h3>Diagnostic Center</h3>
+        <p>Pathology, imaging, sample collection, report tracking, and diagnostic assistance.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="official" class="tab">
+    <h2>Official</h2>
+    <div class="official-grid">
+      <article><h3>Notice</h3><p>Latest public hospital notices and patient advisories.</p></article>
+      <article><h3>Tender</h3><p>Tender announcements and procurement information.</p></article>
+      <article><h3>Order</h3><p>Administrative orders and hospital instructions.</p></article>
+      <article><h3>Circular</h3><p>Internal and public circulars from hospital authorities.</p></article>
+    </div>
+  </section>
+
+  <section id="available-doctors" class="tab">
+    <h2>DRs Available</h2>
+    <div class="doctor-specialties">
+      <span>General Medicine</span>
+      <span>General Surgery</span>
+      <span>Neuro Medicine</span>
+      <span>Nephrology</span>
+      <span>Gastroenterology</span>
+      <span>Cardiology</span>
+      <span>ENT</span>
+    </div>
+  </section>
+
+  <section id="admission" class="tab">
+    <h2>If Patient Has To Take Decision</h2>
+    <div class="admission-box">
+      <h3>Admission</h3>
+      <form class="grid decision-form">
+        <input name="patient_name" placeholder="Patient Name" />
+        <input name="aadhaar_card_no" placeholder="Adhaar Card no.:" />
+        <input name="bank_account_details" placeholder="Bank Account Details :" />
+        <select name="decision">
+          <option value="">Decision Status</option>
+          <option>Ready for Admission</option>
+          <option>Needs Consultation</option>
+          <option>Pending Documents</option>
+        </select>
+        <button type="button">Save Decision</button>
+      </form>
+    </div>
+  </section>
+
+  <section id="patients" class="tab">
+    <h2>Patients</h2>
+    <form id="patient-form" class="grid">
+      <input name="full_name" placeholder="Full name" required />
+      <select name="gender" required>
+        <option value="">Gender</option><option>Male</option><option>Female</option><option>Other</option>
+      </select>
+      <input name="date_of_birth" type="date" required />
+      <input name="phone_number" placeholder="Phone" required />
+      <input name="email" type="email" placeholder="Email" />
+      <input name="district" placeholder="District" />
+      <button type="submit">Add Patient</button>
+    </form>
+    <table id="patients-table"><thead><tr>
+      <th>ID</th><th>Name</th><th>Gender</th><th>DOB</th><th>Phone</th><th>City</th>
+    </tr></thead><tbody></tbody></table>
+  </section>
+
+  <section id="doctors" class="tab">
+    <h2>Doctors</h2>
+    <table id="doctors-table"><thead><tr>
+      <th>ID</th><th>Name</th><th>Specialization</th><th>Dept</th><th>Status</th>
+    </tr></thead><tbody></tbody></table>
+  </section>
+
+  <section id="appointments" class="tab">
+    <h2>Appointments</h2>
+    <table id="appointments-table"><thead><tr>
+      <th>ID</th><th>Patient</th><th>Doctor</th><th>Date</th><th>Time</th><th>Status</th>
+    </tr></thead><tbody></tbody></table>
+  </section>
+
+  <section id="diagnostics" class="tab">
+    <h2>Diagnostics</h2>
+    <form id="diagnostics-form" class="grid">
+      <select name="patient_id" id="diagnostics-patient-id" required>
+        <option value="">Select patient</option>
+      </select>
+      <select name="doctor_id" id="diagnostics-doctor-id" required>
+        <option value="">Select doctor</option>
+      </select>
+      <input type="date" name="diagnosis_date" required />
+      <input name="diagnosis_summary" placeholder="Diagnosis summary" required />
+      <select name="status">
+        <option value="Open">Open</option>
+        <option value="Under Treatment">Under Treatment</option>
+        <option value="Resolved">Resolved</option>
+      </select>
+      <textarea name="symptoms" placeholder="Symptoms"></textarea>
+      <textarea name="treatment_plan" placeholder="Treatment plan"></textarea>
+      <textarea name="notes" placeholder="Notes"></textarea>
+      <button type="submit">Add Diagnosis</button>
+    </form>
+    <table id="diagnostics-table"><thead><tr>
+      <th>ID</th><th>Patient</th><th>Doctor</th><th>Date</th><th>Diagnosis</th><th>Status</th>
+    </tr></thead><tbody></tbody></table>
+  </section>
+
+  <section id="billing" class="tab">
+    <h2>Billing</h2>
+    <table id="billing-table"><thead><tr>
+      <th>Bill ID</th><th>Patient ID</th><th>Total</th><th>Status</th><th>Method</th><th>Date</th>
+    </tr></thead><tbody></tbody></table>
+  </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
